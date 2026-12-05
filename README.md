@@ -1,6 +1,6 @@
 ## Hey, I'm Yash. Thanks for stopping by!
 
-#### LinkedIn: <linkedin.com/in/ytpatel17>
+#### LinkedIn: <https://www.linkedin.com/in/ytpatel17>
 #### Email: ytpatel17@gmail.com
 
 
